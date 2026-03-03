@@ -64,6 +64,6 @@ The Minimax algorithm evaluates all possible moves and chooses the optimal one a
 
 ## System Demo Video
 
-[Watch demo video](assets/demo.mp4)
+[Watch demo video](https://youtu.be/MvmJScimv2E)
 ![alt text](assets/image.png)
 > “The user interface was generated using Vibecoding, and the AI logic and Minimax algorithm were implemented by me based on concepts from Artificial Intelligence: A Modern Approach by S. Russell and P. Norvig.”
